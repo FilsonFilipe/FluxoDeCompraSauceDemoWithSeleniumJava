@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Suite de Testes de Compras">
+    <test name="Testes Funcionais da Loja">
+        <classes>
+            <class name="Compra.LoginTest"/>
+            <class name="Compra.CartTest"/>
+            <class name="Compra.CheckoutCompleteTest"/>
+            <class name="Compra.CheckoutStepOneTest"/>
+            <class name="Compra.CheckoutStepTwoTest"/>
+            <class name="Compra.HomePageTest"/>
+        </classes>
+    </test>
+</suite>
